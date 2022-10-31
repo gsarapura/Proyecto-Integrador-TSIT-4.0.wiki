@@ -13,9 +13,20 @@ Se subieron los siguientes archivos a la rama Develop:
 - modelo.py
 - vista.py
 
-#2° Meeting grupal
+# 2° Meeting grupal
 
 24/10/2022 19:00 hs.
 
 Se decidió corroborar los códigos propuestos por cada integrante. Se integraron en los respectivos archivos los códigos individuales en la rama Develop, corrección de errores, ajustes de sintaxis, métodos de funciones python con consultas enlazadas a SQL. Cierre de tareas de Sprint.
 Nuevamente se contó con la participación de los 4 integrantes, por lo tanto, se dió por terminada la instancia con los requerimientos mínimos indispensables especificados para tal fin, al comprobar la funcionalidad del programa.
+
+# 3° Meeting grupal.
+
+30/10/2022 16:00 hs.
+
+Nos reunimos nuevamente para trabajar sobre las ramas en conjunto con todos los integrantes del equipo para resolver los siguientes puntos del programa en desarrollo.
+
+-Preparación de la base de datos, inserción de datos de prueba. 
+-Validación de consultas SQL con la BD.
+-Control de Errores, modificación y resolución de los mismos.
+-Testing de las distintas funcionalidades del programa, comprobación de funcionamiento óptimo del mismo.
